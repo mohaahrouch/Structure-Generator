@@ -1,0 +1,88 @@
+.footer {
+  background: #222831;
+  color: #eeeeee;
+  padding: 3rem 1.5rem 1rem;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Brand */
+.footer-brand h2 {
+  color: #00adb5;
+  font-size: 1.8rem;
+  margin-bottom: 0.8rem;
+}
+
+.footer-brand p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #cccccc;
+}
+
+/* Links */
+.footer-links h3,
+.footer-social h3 {
+  color: #00adb5;
+  margin-bottom: 0.8rem;
+  font-size: 1.2rem;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin: 0.5rem 0;
+}
+
+.footer-links ul li a {
+  color: #eeeeee;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links ul li a:hover {
+  color: #00adb5;
+}
+
+/* Social */
+.social-icons {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-icons a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #393e46;
+  color: #eeeeee;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  background: #00adb5;
+  color: #ffffff;
+}
+
+/* Bottom */
+.footer-bottom {
+  margin-top: 2rem;
+  text-align: center;
+  border-top: 1px solid #393e46;
+  padding-top: 1rem;
+  font-size: 0.9rem;
+  color: #cccccc;
+}
